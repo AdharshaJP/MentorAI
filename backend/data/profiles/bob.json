@@ -1,0 +1,71 @@
+{
+  "discovered_concepts": [
+    {
+      "concept": "complement lookup",
+      "problem_context": "Two Sum",
+      "evidence": "independently identified that storing seen values enables O(1) check",
+      "discovered_at": "2025-01-02T00:00:00+00:00"
+    },
+    {
+      "concept": "two pointers",
+      "problem_context": "3Sum sorted array",
+      "evidence": "independently suggested moving pointers from both ends",
+      "discovered_at": "2025-01-05T00:00:00+00:00"
+    },
+    {
+      "concept": "search space reduction",
+      "problem_context": "Binary search variant",
+      "evidence": "recognized that half the candidates can be eliminated each step",
+      "discovered_at": "2025-01-08T00:00:00+00:00"
+    }
+  ],
+  "misconceptions": [
+    {
+      "description": "The student's approach has a logical correctness issue in terms of efficiency, as it checks every pair of numbers in the array, resulting in a high time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:59:26.073590+00:00",
+      "last_seen": "2026-05-31T16:59:26.073590+00:00"
+    },
+    {
+      "description": "The student has not yet considered the efficiency of their approach and how it scales with larger input sizes.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T17:00:00.246180+00:00",
+      "last_seen": "2026-05-31T17:00:00.246180+00:00"
+    },
+    {
+      "description": "The student has not yet considered how to reduce the time complexity of their approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T17:00:52.271152+00:00",
+      "last_seen": "2026-05-31T17:00:52.271152+00:00"
+    }
+  ],
+  "hint_counts_per_session": [
+    1,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "problems_attempted": 8,
+  "last_updated": "2026-05-31T17:00:52.274157+00:00",
+  "strengths": {
+    "complement_lookup": 3,
+    "two_pointers": 2,
+    "search_space_reduction": 2,
+    "hashmaps": 3
+  },
+  "weaknesses": {
+    "complexity_analysis": 2,
+    "the_student_has_not_yet_considered_the_e": 1
+  },
+  "patterns": {
+    "independent_discoverer": 4,
+    "starts_with_bruteforce": 4
+  }
+}

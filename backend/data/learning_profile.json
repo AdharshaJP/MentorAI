@@ -1,0 +1,696 @@
+{
+  "discovered_concepts": [
+    {
+      "concept": "xor operation",
+      "problem_context": "540. Single Element in a Sorted Array\nSolved\nMedium\nTopics\npremium lock icon\nCompanies\nYou are given",
+      "evidence": "(detected during session)",
+      "discovered_at": "2026-05-25T16:50:38.010243+00:00"
+    },
+    {
+      "concept": "xor operation for single element",
+      "problem_context": "540. Single Element in a Sorted Array\nSolved\nMedium\nTopics\npremium lock icon\nCompanies\nYou are given",
+      "evidence": "(detected during session)",
+      "discovered_at": "2026-05-25T16:50:59.769149+00:00"
+    }
+  ],
+  "misconceptions": [
+    {
+      "description": "The student believes that using two loops to compare every pair is the only way to solve the problem, indicating a lack of awareness of more efficient algorithms, such as using a hash table to store the numbers and their indices.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-24T16:18:50.881702+00:00",
+      "last_seen": "2026-05-24T16:48:52.594718+00:00"
+    },
+    {
+      "description": "The student believes that using two loops is the only way to solve the problem, lacking awareness of more efficient algorithms like hash tables.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T16:20:22.394054+00:00",
+      "last_seen": "2026-05-24T16:20:22.394054+00:00"
+    },
+    {
+      "description": "The student believes that initializing a hashmap for each comparison would have the same complexity as using two loops, indicating a lack of understanding of how hashmaps can be used to reduce complexity",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:01:23.909789+00:00",
+      "last_seen": "2026-05-24T17:01:39.524028+00:00"
+    },
+    {
+      "description": "The student is unsure about how duplicate numbers are handled and whether the same element can be reused, indicating a need for clarification on hashmap usage and potential edge cases.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:02:56.309519+00:00",
+      "last_seen": "2026-05-24T17:02:56.309519+00:00"
+    },
+    {
+      "description": "The student likely believes that using two loops to compare every pair is the only way to solve the problem, lacking awareness of more efficient algorithms like hash tables.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:05:56.106359+00:00",
+      "last_seen": "2026-05-24T17:05:56.106359+00:00"
+    },
+    {
+      "description": "The student is struggling to find an efficient way to reduce the search space without missing the maximum area, and they are unsure about how to safely skip pairs of lines.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:09:36.309982+00:00",
+      "last_seen": "2026-05-24T17:09:36.309982+00:00"
+    },
+    {
+      "description": "The student still believes that checking every possible pair or moving lines based on their heights is the only way to solve the problem efficiently, lacking awareness of a more efficient two-pointer approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:10:05.095466+00:00",
+      "last_seen": "2026-05-24T17:10:05.096507+00:00"
+    },
+    {
+      "description": "The student believes that checking every possible pair of lines is the only way to find the maximum area, resulting in a high time complexity due to nested loops.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:19:12.057919+00:00",
+      "last_seen": "2026-05-24T17:19:12.057919+00:00"
+    },
+    {
+      "description": "The student still thinks that they need to consider all pairs of lines, but they are starting to realize that moving the pointer at the shorter line might be a more efficient approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:20:11.610197+00:00",
+      "last_seen": "2026-05-24T17:20:11.610197+00:00"
+    },
+    {
+      "description": "The student is still refining their understanding of how to efficiently move the pointers to find the maximum area, but they are on the right track with their latest idea.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:20:37.638591+00:00",
+      "last_seen": "2026-05-24T17:20:37.638591+00:00"
+    },
+    {
+      "description": "The student thinks that using a binary search tree instead of an array could further improve the time complexity for finding the maximum area, which is not the case for this specific problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:24:10.505758+00:00",
+      "last_seen": "2026-05-24T17:24:10.505758+00:00"
+    },
+    {
+      "description": "The student is still thinking in terms of comparing every pair, lacking awareness of using a hash table to store numbers and their indices for efficient lookup.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:36:35.883590+00:00",
+      "last_seen": "2026-05-24T17:36:35.883590+00:00"
+    },
+    {
+      "description": "The student's suggestion of using a binary tree may not be the most efficient solution for this problem, as a hash table would be more suitable for storing and looking up numbers and their indices.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-24T17:38:49.263587+00:00",
+      "last_seen": "2026-05-24T17:38:49.263587+00:00"
+    },
+    {
+      "description": "The student does not realize that the current implementation using XOR does not meet the time complexity requirement of O(log n) and that a more efficient approach like binary search is needed.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:44:50.423825+00:00",
+      "last_seen": "2026-05-25T16:44:50.423825+00:00"
+    },
+    {
+      "description": "The student may not fully understand how XOR works in this context or may not be aware that the input array is sorted, which could lead to a more efficient solution using binary search.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:45:10.583823+00:00",
+      "last_seen": "2026-05-25T16:45:10.583823+00:00"
+    },
+    {
+      "description": "The student may not fully understand how to apply the XOR operation to the given sorted array to achieve the desired result in O(log n) time and O(1) space.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:45:53.326986+00:00",
+      "last_seen": "2026-05-25T16:45:53.326986+00:00"
+    },
+    {
+      "description": "The student's understanding of how to apply binary search to find the single element in the sorted array is unclear, indicating a potential gap in their implementation strategy.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:46:23.217454+00:00",
+      "last_seen": "2026-05-25T16:46:23.217454+00:00"
+    },
+    {
+      "description": "The student is considering a linear search, which does not meet the O(log n) time complexity requirement.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:47:18.798801+00:00",
+      "last_seen": "2026-05-25T16:47:18.798801+00:00"
+    },
+    {
+      "description": "The student believes a linear search is efficient for this problem, despite the requirement for a O(log n) time solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:47:35.475242+00:00",
+      "last_seen": "2026-05-25T16:47:35.475242+00:00"
+    },
+    {
+      "description": "The student still lacks a clear understanding of how to leverage this pattern to achieve an O(log n) time complexity, possibly thinking that a simple iteration or comparison is sufficient.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T16:49:05.905586+00:00",
+      "last_seen": "2026-05-25T16:49:05.905586+00:00"
+    },
+    {
+      "description": "The student seems to be confused about how to apply the XOR operation in the context of the given problem, specifically in a sorted array where every element appears exactly twice except for one.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T17:02:06.558552+00:00",
+      "last_seen": "2026-05-25T17:02:06.558552+00:00"
+    },
+    {
+      "description": "The student's solution does not meet the required time complexity of O(log n) and has a logical error.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T17:19:47.120908+00:00",
+      "last_seen": "2026-05-25T17:19:47.120908+00:00"
+    },
+    {
+      "description": "The student still lacks understanding of how to apply binary search to this specific problem, and the XOR operation is not being utilized correctly in the given code.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T17:20:34.117283+00:00",
+      "last_seen": "2026-05-25T17:20:34.117283+00:00"
+    },
+    {
+      "description": "The student is considering using linear search, which would not meet the O(log n) time complexity requirement.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T17:21:04.668467+00:00",
+      "last_seen": "2026-05-25T17:21:04.668467+00:00"
+    },
+    {
+      "description": "The student is unsure how to target the single element using binary search, indicating a lack of understanding of how to apply binary search to this specific problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-25T17:22:43.062187+00:00",
+      "last_seen": "2026-05-25T17:22:43.062187+00:00"
+    },
+    {
+      "description": "The student does not handle the case where the root is not an integer and does not check for edge cases such as n being 0 or m being negative.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:22:33.421409+00:00",
+      "last_seen": "2026-05-26T04:22:33.421409+00:00"
+    },
+    {
+      "description": "The student is unsure if the current implementation is optimal.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:22:56.836408+00:00",
+      "last_seen": "2026-05-26T04:22:56.836408+00:00"
+    },
+    {
+      "description": "The student's code does not handle the case when the nth root is not an integer, which is a requirement of the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:23:43.601781+00:00",
+      "last_seen": "2026-05-26T04:23:43.601781+00:00"
+    },
+    {
+      "description": "The student is unsure about the optimality of their solution and has a misconception about non-integer roots, thinking it means the solution is incorrect",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:24:42.533607+00:00",
+      "last_seen": "2026-05-26T04:24:42.533607+00:00"
+    },
+    {
+      "description": "The student's code does not handle cases where the nth root is not an integer, which is a requirement of the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:25:46.596735+00:00",
+      "last_seen": "2026-05-26T04:25:46.596735+00:00"
+    },
+    {
+      "description": "The student does not check if the root is an integer and does not handle cases where m is negative or n is zero.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:26:05.094809+00:00",
+      "last_seen": "2026-05-26T04:26:05.097695+00:00"
+    },
+    {
+      "description": "The student's code does not handle the case where the root is not an integer, which is a key requirement of the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:26:37.308959+00:00",
+      "last_seen": "2026-05-26T04:26:37.308959+00:00"
+    },
+    {
+      "description": "The student may not be aware of the potential edge cases such as n or m being zero or negative, and the code does not handle these cases.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T04:32:54.146233+00:00",
+      "last_seen": "2026-05-26T04:32:54.146233+00:00"
+    },
+    {
+      "description": "The student is unsure about the efficiency of their approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-26T09:19:15.222230+00:00",
+      "last_seen": "2026-05-26T09:19:15.222230+00:00"
+    },
+    {
+      "description": "The student believes that their current implementation using a priority queue does not scale well, indicating a potential lack of understanding of the algorithm's time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T06:44:49.607412+00:00",
+      "last_seen": "2026-05-27T06:44:49.607412+00:00"
+    },
+    {
+      "description": "The student believes that their current approach does not scale well, indicating a potential lack of understanding of the time complexity of their algorithm.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T06:58:44.606229+00:00",
+      "last_seen": "2026-05-27T06:58:44.606229+00:00"
+    },
+    {
+      "description": "The student is concerned about the optimality of their solution, but the provided code seems logically correct.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:05:16.957862+00:00",
+      "last_seen": "2026-05-27T07:05:16.957862+00:00"
+    },
+    {
+      "description": "The student's current approach may not be optimal and does not utilize the monotonic property of the answer space.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:19:50.634628+00:00",
+      "last_seen": "2026-05-27T07:19:50.634628+00:00"
+    },
+    {
+      "description": "The student thinks their current approach might be the only way to solve the problem, lacking awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:21:24.458989+00:00",
+      "last_seen": "2026-05-27T07:21:24.458989+00:00"
+    },
+    {
+      "description": "The student believes their current approach is the only way to solve the problem and is not aware of a more efficient algorithm.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:23:05.008957+00:00",
+      "last_seen": "2026-05-27T07:23:05.008957+00:00"
+    },
+    {
+      "description": "The student's current approach may not be optimal and may not provide the exact answer to 6 decimal places.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:34:51.244098+00:00",
+      "last_seen": "2026-05-27T07:34:51.244098+00:00"
+    },
+    {
+      "description": "The student's current approach may not lead to the optimal solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:35:38.620161+00:00",
+      "last_seen": "2026-05-27T07:35:38.620161+00:00"
+    },
+    {
+      "description": "The student's current approach may not be optimal and lacks awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:40:36.077888+00:00",
+      "last_seen": "2026-05-27T07:40:36.077888+00:00"
+    },
+    {
+      "description": "The student's current approach does not consider the possibility of using a more efficient algorithm that takes advantage of the monotonic property of the answer space.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:41:06.313865+00:00",
+      "last_seen": "2026-05-27T07:41:06.313865+00:00"
+    },
+    {
+      "description": "The student believes that linearly increasing the capacity is the only way to solve the problem, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 4,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:42:19.365537+00:00",
+      "last_seen": "2026-05-29T15:27:07.193161+00:00"
+    },
+    {
+      "description": "The student is unaware of more efficient algorithms like binary search for capacity and thinks linear search is too slow but doesn't see another way.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:44:14.403567+00:00",
+      "last_seen": "2026-05-27T07:44:14.403567+00:00"
+    },
+    {
+      "description": "The student is unaware of a more efficient algorithm to find the minimum ship capacity, despite recognizing the inefficiency of the current approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:45:20.056232+00:00",
+      "last_seen": "2026-05-27T07:45:20.056232+00:00"
+    },
+    {
+      "description": "The student is not aware of a more efficient algorithm to find the minimum ship capacity, such as using binary search.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-27T07:47:00.149216+00:00",
+      "last_seen": "2026-05-27T07:47:00.149216+00:00"
+    },
+    {
+      "description": "The student is concerned about the time complexity of the current approach but hasn't considered using a more efficient algorithm like binary search.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:05:40.206125+00:00",
+      "last_seen": "2026-05-29T15:05:40.206125+00:00"
+    },
+    {
+      "description": "The student is concerned about the efficiency of the linear search approach.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:06:48.794810+00:00",
+      "last_seen": "2026-05-29T15:28:19.343169+00:00"
+    },
+    {
+      "description": "The student believes that increasing capacity linearly is the only way to test capacities, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 4,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:08:01.845676+00:00",
+      "last_seen": "2026-05-29T16:00:02.549724+00:00"
+    },
+    {
+      "description": "The student lacks understanding of why a divide and conquer approach, specifically binary search, can be applied to this problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:11:16.689058+00:00",
+      "last_seen": "2026-05-29T15:11:16.689058+00:00"
+    },
+    {
+      "description": "The student believes that linearly increasing capacity is the only way to find the minimum ship capacity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:21:10.105949+00:00",
+      "last_seen": "2026-05-29T15:21:10.105949+00:00"
+    },
+    {
+      "description": "The student is concerned about the efficiency of increasing capacity linearly, but hasn't considered a more efficient approach like binary search.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:29:11.865080+00:00",
+      "last_seen": "2026-05-29T15:29:11.865080+00:00"
+    },
+    {
+      "description": "The student is not aware of the applicability of binary search to find the minimum capacity more efficiently.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:31:31.490383+00:00",
+      "last_seen": "2026-05-29T15:31:31.490383+00:00"
+    },
+    {
+      "description": "The student believes that linear search is the only way to solve the problem and is concerned about its optimality.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:32:06.660579+00:00",
+      "last_seen": "2026-05-29T15:32:06.660579+00:00"
+    },
+    {
+      "description": "The student is unaware of the applicability of binary search to reduce the search space for the minimum ship capacity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-29T15:36:45.040103+00:00",
+      "last_seen": "2026-05-29T15:36:45.040103+00:00"
+    },
+    {
+      "description": "null",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:53:55.284035+00:00",
+      "last_seen": "2026-05-30T14:53:55.284035+00:00"
+    },
+    {
+      "description": "The student lacks awareness of more efficient algorithms and believes that using multiple loops is the only way to solve the problem.",
+      "occurrences": 5,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:54:09.731326+00:00",
+      "last_seen": "2026-05-30T16:18:47.747614+00:00"
+    },
+    {
+      "description": "The student's approach has a high time complexity due to the use of three nested loops, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:56:14.560684+00:00",
+      "last_seen": "2026-05-30T15:15:28.624324+00:00"
+    },
+    {
+      "description": "The student lacks awareness of more efficient algorithms, such as using a hash table or sorting and two pointers, to solve the problem.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:56:33.188102+00:00",
+      "last_seen": "2026-05-30T14:59:46.823327+00:00"
+    },
+    {
+      "description": "The student believes that using three nested loops is the only way to solve the problem, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:58:23.169252+00:00",
+      "last_seen": "2026-05-30T14:58:23.169252+00:00"
+    },
+    {
+      "description": "The student believes that using multiple loops is the only way to solve the problem, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 3,
+      "resolved": false,
+      "first_seen": "2026-05-30T14:58:36.984362+00:00",
+      "last_seen": "2026-05-30T16:07:54.232662+00:00"
+    },
+    {
+      "description": "The student believes that using three loops to compare every triplet is the only way to solve the problem, indicating a lack of awareness of more efficient algorithms.",
+      "occurrences": 14,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:00:37.510928+00:00",
+      "last_seen": "2026-05-30T16:19:52.255553+00:00"
+    },
+    {
+      "description": "The student lacks understanding of why binary search can be applied here and how it relates to the monotonic property of the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:01:03.728421+00:00",
+      "last_seen": "2026-05-30T15:01:03.728421+00:00"
+    },
+    {
+      "description": "The student believes that trying all possibilities with three loops is the most efficient way to solve the problem.",
+      "occurrences": 7,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:03:15.918835+00:00",
+      "last_seen": "2026-05-30T16:03:46.731620+00:00"
+    },
+    {
+      "description": "The student lacks awareness of more efficient algorithms to solve the problem, relying solely on comparing every possible triplet.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:14:31.466793+00:00",
+      "last_seen": "2026-05-30T15:14:31.466793+00:00"
+    },
+    {
+      "description": "The student's current approach has a high time complexity and lacks awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:15:03.327308+00:00",
+      "last_seen": "2026-05-30T15:15:03.327308+00:00"
+    },
+    {
+      "description": "The student believes that using multiple loops to compare every possibility is the only way to solve the problem, lacking awareness of more efficient algorithms.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-30T15:16:13.677170+00:00",
+      "last_seen": "2026-05-30T16:15:27.342133+00:00"
+    },
+    {
+      "description": "The student's approach has a high time complexity and does not handle duplicate triplets efficiently.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:02:52.338918+00:00",
+      "last_seen": "2026-05-30T16:02:52.338918+00:00"
+    },
+    {
+      "description": "The student lacks understanding of more efficient algorithms and believes that using two loops to compare every pair is the only way to solve the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:04:16.418621+00:00",
+      "last_seen": "2026-05-30T16:04:16.418621+00:00"
+    },
+    {
+      "description": "The student believes that brute-force or simple comparison methods are the primary ways to solve problems, lacking awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:07:24.840344+00:00",
+      "last_seen": "2026-05-30T16:07:24.840344+00:00"
+    },
+    {
+      "description": "The student believes that using multiple loops is the primary way to solve the problem and lacks understanding of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:13:50.375544+00:00",
+      "last_seen": "2026-05-30T16:13:50.375544+00:00"
+    },
+    {
+      "description": "The student believes that using brute force with three loops is the only way to solve the problem, lacking awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:14:23.851725+00:00",
+      "last_seen": "2026-05-30T16:14:23.851725+00:00"
+    },
+    {
+      "description": "The student believes that using brute-force with multiple loops is the primary way to solve the problem, lacking awareness of more efficient algorithms.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:16:06.458457+00:00",
+      "last_seen": "2026-05-30T16:16:06.458457+00:00"
+    },
+    {
+      "description": "The student lacks understanding of how to apply the two pointers technique efficiently to reduce the time complexity of the solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:18:16.001534+00:00",
+      "last_seen": "2026-05-30T16:18:16.001534+00:00"
+    }
+  ],
+  "hint_counts_per_session": [
+    1,
+    3,
+    5,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+  ],
+  "problems_attempted": 142,
+  "last_updated": "2026-05-30T16:19:52.256414+00:00"
+}

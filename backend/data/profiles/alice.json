@@ -1,0 +1,530 @@
+{
+  "discovered_concepts": [
+    {
+      "concept": "complement lookup",
+      "problem_context": "Given an integer array nums and an integer target, return the indices of the two numbers such that t",
+      "evidence": "(detected during session)",
+      "discovered_at": "2026-05-31T15:15:40.794653+00:00"
+    }
+  ],
+  "misconceptions": [
+    {
+      "description": "I have to check every possibility, there is no other way",
+      "occurrences": 6,
+      "resolved": false,
+      "first_seen": "2025-01-01T00:00:00+00:00",
+      "last_seen": "2026-06-18T18:17:33.682320+00:00"
+    },
+    {
+      "description": "The array has to be sorted before anything can be done",
+      "occurrences": 3,
+      "resolved": false,
+      "first_seen": "2025-01-03T00:00:00+00:00",
+      "last_seen": "2025-01-10T00:00:00+00:00"
+    },
+    {
+      "description": "The student's approach does not consider the efficiency of the solution and does not take advantage of any properties of the input data.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:53:39.079204+00:00",
+      "last_seen": "2026-05-30T16:53:39.079204+00:00"
+    },
+    {
+      "description": "The student does not consider the inefficiency of their approach and the potential for a more optimal solution.",
+      "occurrences": 17,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:53:52.774718+00:00",
+      "last_seen": "2026-06-18T18:14:06.204738+00:00"
+    },
+    {
+      "description": "The student's current approach does not consider the inefficiency of checking every pair of numbers, resulting in a high time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:55:23.791662+00:00",
+      "last_seen": "2026-05-30T16:55:23.791662+00:00"
+    },
+    {
+      "description": "The student's approach does not consider the inefficiency of nested loops for large inputs and does not utilize any form of search space elimination or abstraction to improve efficiency.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:55:49.501154+00:00",
+      "last_seen": "2026-05-30T16:55:49.501154+00:00"
+    },
+    {
+      "description": "The student believes that checking every pair of numbers is the most efficient way to solve the problem.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:57:20.548420+00:00",
+      "last_seen": "2026-05-30T16:57:20.548420+00:00"
+    },
+    {
+      "description": "The student's current approach has a high time complexity due to checking every pair of numbers in the array.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-30T16:58:24.596031+00:00",
+      "last_seen": "2026-05-31T15:05:56.877977+00:00"
+    },
+    {
+      "description": "The student's approach has a high time complexity due to checking every pair of numbers in the array.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-30T17:00:02.375111+00:00",
+      "last_seen": "2026-05-31T14:03:05.256445+00:00"
+    },
+    {
+      "description": "The student does not consider the inefficiency of their brute-force approach and how it can be improved.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-30T17:00:40.474316+00:00",
+      "last_seen": "2026-05-30T17:00:40.474316+00:00"
+    },
+    {
+      "description": "The student is not considering the inefficiency of their approach and has not thought about how to eliminate the inner scan.",
+      "occurrences": 2,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:07:35.248220+00:00",
+      "last_seen": "2026-06-18T18:18:19.234036+00:00"
+    },
+    {
+      "description": "The student believes their current approach is efficient and does not consider the possibility of a more efficient solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:07:58.103744+00:00",
+      "last_seen": "2026-05-31T14:07:58.103744+00:00"
+    },
+    {
+      "description": "The student believes that using binary search can directly solve the problem without understanding the underlying structural condition that enables it.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:08:30.650152+00:00",
+      "last_seen": "2026-05-31T14:08:30.650152+00:00"
+    },
+    {
+      "description": "The student thinks that trying every possible pair is the only way to solve the problem, and has not considered the inefficiency of this approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:09:13.141913+00:00",
+      "last_seen": "2026-05-31T14:09:13.141913+00:00"
+    },
+    {
+      "description": "The student believes the time complexity is O(n) because they think one loop can be eliminated, but they haven't considered how to achieve this.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:09:49.456488+00:00",
+      "last_seen": "2026-05-31T14:09:49.456488+00:00"
+    },
+    {
+      "description": "The student does not understand how to eliminate the inner scan to improve efficiency.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:10:45.143056+00:00",
+      "last_seen": "2026-05-31T14:10:45.143056+00:00"
+    },
+    {
+      "description": "The student has not yet considered the inefficiency of their approach and how it can be improved.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:11:18.287437+00:00",
+      "last_seen": "2026-05-31T14:11:18.287437+00:00"
+    },
+    {
+      "description": "The student does not yet understand how to eliminate the inner loop by making the search operation constant.",
+      "occurrences": 4,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:24:46.377927+00:00",
+      "last_seen": "2026-06-09T07:09:39.121613+00:00"
+    },
+    {
+      "description": "The student does not understand how to store elements to achieve constant-time lookup.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:25:00.659876+00:00",
+      "last_seen": "2026-05-31T14:25:00.659876+00:00"
+    },
+    {
+      "description": "The student does not understand how to store elements to find a specific number in constant time.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:25:32.198199+00:00",
+      "last_seen": "2026-05-31T14:25:32.198199+00:00"
+    },
+    {
+      "description": "The student does not yet understand how to utilize stored information to find the complement of a given number in constant time.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T14:26:09.662182+00:00",
+      "last_seen": "2026-05-31T14:26:09.662182+00:00"
+    },
+    {
+      "description": "The student does not recognize the inefficiency of their approach and the potential for a better solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:05:20.961630+00:00",
+      "last_seen": "2026-05-31T15:05:20.961630+00:00"
+    },
+    {
+      "description": "The student is unsure how to efficiently store and check for the complement of a number in the array.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:06:49.862277+00:00",
+      "last_seen": "2026-05-31T15:06:49.862277+00:00"
+    },
+    {
+      "description": "The student does not yet understand how to improve the efficiency of their solution by storing seen values and checking their complements.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:07:09.824530+00:00",
+      "last_seen": "2026-05-31T15:07:09.824530+00:00"
+    },
+    {
+      "description": "The student believes the current approach with nested loops is the only way to solve the problem and does not fully understand how storing complements can reduce the time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:08:38.430422+00:00",
+      "last_seen": "2026-05-31T15:08:38.430422+00:00"
+    },
+    {
+      "description": "The student does not consider the inefficiency of the brute-force approach and has not demonstrated an understanding of how to eliminate the inner scan.",
+      "occurrences": 3,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:11:47.749645+00:00",
+      "last_seen": "2026-06-09T07:08:46.255661+00:00"
+    },
+    {
+      "description": "The student still thinks in terms of brute force and hasn't fully grasped how storing seen numbers can instantly reveal their complements, thus reducing the need for the inner loop.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:12:42.524132+00:00",
+      "last_seen": "2026-05-31T15:12:42.524132+00:00"
+    },
+    {
+      "description": "The student is unsure about how to store the numbers they've seen so far and their indices to find the complement of a number in less than O(n) time.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:14:30.855186+00:00",
+      "last_seen": "2026-05-31T15:14:30.855186+00:00"
+    },
+    {
+      "description": "The student thinks mentioning 'hashSet' is enough, but lacks understanding of the structural property that enables constant time lookup of a number's complement.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:17:30.646301+00:00",
+      "last_seen": "2026-05-31T15:17:30.646301+00:00"
+    },
+    {
+      "description": "The student does not see a way to eliminate the inner scan, which is the main contributor to the high time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:35:49.252378+00:00",
+      "last_seen": "2026-05-31T15:35:49.252378+00:00"
+    },
+    {
+      "description": "The student has not yet realized how to utilize the stored values to eliminate the inner scan and reduce the time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T15:36:29.167757+00:00",
+      "last_seen": "2026-05-31T15:36:29.167757+00:00"
+    },
+    {
+      "description": "The student does not consider the inefficiency of the nested loops for large input arrays.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:56:12.835132+00:00",
+      "last_seen": "2026-05-31T16:56:12.835132+00:00"
+    },
+    {
+      "description": "The student does not yet understand why a hashmap is useful in this context, specifically how it enables instant checking of a number's complement.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:56:54.278866+00:00",
+      "last_seen": "2026-05-31T16:56:54.278866+00:00"
+    },
+    {
+      "description": "The student has not yet considered the time complexity of their brute force approach and how it can be improved.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:57:36.534221+00:00",
+      "last_seen": "2026-05-31T16:57:36.534221+00:00"
+    },
+    {
+      "description": "null",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:58:10.298474+00:00",
+      "last_seen": "2026-05-31T16:58:10.298474+00:00"
+    },
+    {
+      "description": "The student's current implementation does not utilize the complement lookup efficiently, resulting in a time complexity of O(n²).",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-05-31T16:58:45.633911+00:00",
+      "last_seen": "2026-05-31T16:58:45.633911+00:00"
+    },
+    {
+      "description": "The student does not yet see a more efficient way to solve the problem beyond the brute-force approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-01T13:49:15.410050+00:00",
+      "last_seen": "2026-06-01T13:49:15.410050+00:00"
+    },
+    {
+      "description": "The student has not yet considered using a data structure to store elements for efficient lookup.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-01T13:49:53.969706+00:00",
+      "last_seen": "2026-06-01T13:49:53.969706+00:00"
+    },
+    {
+      "description": "The student has not yet considered a more efficient approach to reduce the time complexity.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-01T13:50:33.092968+00:00",
+      "last_seen": "2026-06-01T13:50:33.092968+00:00"
+    },
+    {
+      "description": "The student struggles to visualize the call stack and how the path list changes during recursive calls.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:48:00.481417+00:00",
+      "last_seen": "2026-06-06T19:48:00.481444+00:00"
+    },
+    {
+      "description": "The student's understanding of how the path list changes during recursive calls is incomplete.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:48:21.455150+00:00",
+      "last_seen": "2026-06-06T19:48:21.455191+00:00"
+    },
+    {
+      "description": "The student does not understand how the path list changes as recursive calls are added to and removed from the call stack.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:49:00.346896+00:00",
+      "last_seen": "2026-06-06T19:49:00.346907+00:00"
+    },
+    {
+      "description": "The student does not understand how the path list changes during recursive calls.",
+      "occurrences": 3,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:50:24.436318+00:00",
+      "last_seen": "2026-06-06T19:52:47.074618+00:00"
+    },
+    {
+      "description": "The student struggles to visualize the call stack and understand how the path list changes during recursive calls.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:51:11.646022+00:00",
+      "last_seen": "2026-06-06T19:51:11.646043+00:00"
+    },
+    {
+      "description": "The student cannot picture the call stack and the changes to the path list during recursive calls.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:53:43.701343+00:00",
+      "last_seen": "2026-06-06T19:53:43.701365+00:00"
+    },
+    {
+      "description": "The student struggles to visualize the call stack and the changes to the path list during recursive calls.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-06T19:54:39.821540+00:00",
+      "last_seen": "2026-06-06T19:54:39.821581+00:00"
+    },
+    {
+      "description": "The student does not yet see the inefficiency of their brute-force approach and how it can be improved.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:09:05.099234+00:00",
+      "last_seen": "2026-06-09T07:09:05.099234+00:00"
+    },
+    {
+      "description": "The student does not yet see how to improve the efficiency of their approach beyond the brute-force method.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:11:19.756576+00:00",
+      "last_seen": "2026-06-09T07:11:19.756576+00:00"
+    },
+    {
+      "description": "The student thinks using a stack might be a solution, but hasn't considered how it would eliminate the inner scan or provide constant time lookup.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:12:11.368448+00:00",
+      "last_seen": "2026-06-09T07:12:11.368448+00:00"
+    },
+    {
+      "description": "The student thinks using a stack might help, but hasn't figured out how to use it to find two numbers that add up to the target in constant time.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:12:47.606966+00:00",
+      "last_seen": "2026-06-09T07:12:47.606966+00:00"
+    },
+    {
+      "description": "The student does not understand how to use a hashmap to eliminate the inner scan in their current approach.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:13:43.075702+00:00",
+      "last_seen": "2026-06-09T07:13:43.075702+00:00"
+    },
+    {
+      "description": "The student has not yet demonstrated understanding of how to use the hashmap to eliminate the inner scan and achieve a more efficient solution.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-09T07:14:20.697004+00:00",
+      "last_seen": "2026-06-09T07:14:20.697004+00:00"
+    },
+    {
+      "description": "The student has not yet considered a more efficient approach that could eliminate the need for the inner scan.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-06-18T18:13:26.936650+00:00",
+      "last_seen": "2026-06-18T18:13:26.936650+00:00"
+    }
+  ],
+  "hint_counts_per_session": [
+    6,
+    5,
+    7,
+    5,
+    6,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "problems_attempted": 107,
+  "last_updated": "2026-06-18T18:18:19.236055+00:00",
+  "strengths": {
+    "complement_lookup": 5
+  },
+  "weaknesses": {
+    "search_space_elimination": 15,
+    "abstraction": 4,
+    "monotonicity_reasoning": 21,
+    "the_student's_approach_does_not_consider": 1,
+    "the_student_does_not_consider_the_ineffi": 10,
+    "complexity_analysis": 17,
+    "the_student_believes_that_checking_every": 1,
+    "the_student_believes_their_current_appro": 1,
+    "the_student_believes_that_using_binary_s": 1,
+    "the_student_thinks_that_trying_every_pos": 1,
+    "the_student_has_not_yet_considered_the_i": 1,
+    "the_student_does_not_recognize_the_ineff": 1,
+    "the_student_is_unsure_how_to_efficiently": 1,
+    "the_student_does_not_yet_understand_how": 1,
+    "the_student_does_not_yet_understand_why": 1,
+    "null": 1,
+    "the_student_has_not_yet_considered_using": 1,
+    "the_student_struggles_to_visualize_the_c": 3,
+    "the_student's_understanding_of_how_the_p": 1,
+    "the_student_does_not_understand_how_the": 4,
+    "the_student_cannot_picture_the_call_stac": 1,
+    "the_student_thinks_using_an_array_might": 1,
+    "the_student_struggles_to_visualize_the_i": 1
+  },
+  "patterns": {
+    "starts_with_bruteforce": 96,
+    "hint_dependent": 5,
+    "avoids_abstraction": 3,
+    "jumps_to_algorithm_names": 16,
+    "independent_discoverer": 5
+  },
+  "visualization_needed": {}
+}
