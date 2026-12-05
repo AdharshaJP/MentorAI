@@ -16,29 +16,35 @@ const SUPPORTED_LANGUAGES = [
 
 export default function CodeEditor({ value, onChange, language, onLanguageChange }) {
   return (
-    <div className="flex flex-col gap-1">
-      <div className="flex items-center justify-between">
-        <label className="text-sm font-semibold text-gray-300 uppercase tracking-wide">
-          Your Code
-        </label>
+    <div className="flex flex-col gap-1.5">
+      <label className="text-sm font-semibold text-gray-300 uppercase tracking-wide flex items-center gap-1.5">
+        <span className="text-brand-400">💻</span> Your Code
+      </label>
 
-        {/* Language selector — drives Monaco's syntax highlighting */}
-        <select
-          className="rounded bg-gray-700 border border-gray-600 text-gray-200 text-xs px-2 py-1
-                     focus:outline-none focus:ring-1 focus:ring-brand-500"
-          value={language}
-          onChange={(e) => onLanguageChange(e.target.value)}
-        >
-          {SUPPORTED_LANGUAGES.map((lang) => (
-            <option key={lang} value={lang}>
-              {lang}
-            </option>
-          ))}
-        </select>
-      </div>
+      {/* Editor chrome — faux window controls + language selector */}
+      <div className="rounded-xl overflow-hidden border border-white/10 shadow-lg shadow-black/20">
+        <div className="flex items-center justify-between bg-gray-900/90 border-b border-white/10 px-3.5 py-2">
+          <div className="flex items-center gap-1.5">
+            <span className="w-2.5 h-2.5 rounded-full bg-red-500/70" />
+            <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/70" />
+            <span className="w-2.5 h-2.5 rounded-full bg-green-500/70" />
+          </div>
 
-      {/* Monaco editor: dark theme, no minimap to save horizontal space */}
-      <div className="rounded-lg overflow-hidden border border-gray-600">
+          {/* Language selector — drives Monaco's syntax highlighting */}
+          <select
+            className="rounded-lg bg-gray-800 border border-white/10 text-gray-200 text-xs px-2.5 py-1
+                       focus:outline-none focus:ring-1 focus:ring-brand-500 hover:border-white/20 transition-colors"
+            value={language}
+            onChange={(e) => onLanguageChange(e.target.value)}
+          >
+            {SUPPORTED_LANGUAGES.map((lang) => (
+              <option key={lang} value={lang}>
+                {lang}
+              </option>
+            ))}
+          </select>
+        </div>
+
         <Editor
           height="320px"
           language={language}
@@ -47,6 +53,7 @@ export default function CodeEditor({ value, onChange, language, onLanguageChange
           theme="vs-dark"
           options={{
             fontSize: 14,
+            fontFamily: "'JetBrains Mono', ui-monospace, monospace",
             minimap: { enabled: false },
             scrollBeyondLastLine: false,
             wordWrap: "on",
@@ -54,6 +61,7 @@ export default function CodeEditor({ value, onChange, language, onLanguageChange
             lineNumbers: "on",
             renderLineHighlight: "line",
             automaticLayout: true, // resizes with its container
+            padding: { top: 12 },
           }}
         />
       </div>

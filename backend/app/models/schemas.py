@@ -44,6 +44,14 @@ class MentorRequest(BaseModel):
     student_reply: str = ""
     student_id: str = "default"
 
+    # Opaque JSON blob carrying pedagogical state forward between turns
+    # (concept graph, reveal level, hint level, stuck count, code analysis
+    # results, etc.) — the frontend stores and resends it verbatim, same
+    # pattern as conversation_history. Empty string on the first submission.
+    # This lets the backend stay stateless (no server-side session store)
+    # while avoiding re-deriving everything from scratch every turn.
+    session_state: str = ""
+
 
 class JournalEntrySummary(BaseModel):
     """
@@ -109,6 +117,14 @@ class MentorFeedback(BaseModel):
         default_factory=JournalEntrySummary
     )
     debug_trace: dict[str, Any] = {}
+
+    # True when this turn resolved the full concept graph for the problem —
+    # the student found the answer. Frontend uses this to show the
+    # acknowledgment immediately and mark Journal/Progress data as stale.
+    session_complete: bool = False
+
+    # Carries forward to the next request's MentorRequest.session_state.
+    session_state: str = ""
 
 
 class MentorResponse(BaseModel):

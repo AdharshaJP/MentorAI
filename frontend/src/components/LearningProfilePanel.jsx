@@ -5,7 +5,7 @@
 
 function DiscoveryChip({ concept }) {
   return (
-    <span className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-violet-900/50 border border-violet-600 text-violet-200">
+    <span className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-violet-500/15 border border-violet-500/40 text-violet-200">
       ✨ {concept}
     </span>
   );
@@ -30,7 +30,7 @@ export default function LearningProfilePanel({ discoveries, misconceptions, prob
   if (!hasDiscoveries && !hasMisconceptions && !problemsAttempted) return null;
 
   return (
-    <div className="rounded-xl border border-gray-700 bg-gray-800/40 p-4 flex flex-col gap-4">
+    <div className="rounded-2xl border border-white/10 bg-gray-900/40 backdrop-blur-sm p-4 flex flex-col gap-4 animate-fade-in-up">
       <h3 className="text-xs font-bold uppercase tracking-widest text-gray-400">
         Your Learning Profile
       </h3>

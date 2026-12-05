@@ -1,8 +1,22 @@
 from fastapi import APIRouter, HTTPException
-from app.graph.journal import _journal_path, LearningJournalEntry
-import json
+from app.graph.journal import _journal_path, LearningJournalEntry, load_journal
 
 router = APIRouter()
+
+
+@router.get("/journal/{student_id}")
+def get_journal(student_id: str):
+    """
+    Returns the student's full learning journal — every captured entry in
+    full detail (initial approach, misconception, successful hint,
+    breakthrough, key insight, reflection), newest first.
+
+    Unlike /progress, which returns rule-derived summary stats for charting,
+    this endpoint returns the raw entries for a history/browsing view.
+    """
+    entries = load_journal(student_id)
+    entries.sort(key=lambda e: e.timestamp, reverse=True)
+    return {"entries": [e.model_dump() for e in entries], "total": len(entries)}
 
 
 @router.get("/progress/{student_id}")

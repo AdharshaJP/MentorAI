@@ -52,9 +52,9 @@ export default function JournalEntryCard({ entry }) {
 
   return (
     <div className="
-      rounded-xl border border-emerald-700 bg-emerald-950/25
+      rounded-2xl border border-emerald-500/30 bg-emerald-500/10 backdrop-blur-sm
       px-4 py-4 flex flex-col gap-3
-      animate-in fade-in duration-300
+      animate-fade-in-up
     ">
       {/* Header */}
       <div className="flex items-start justify-between gap-2">

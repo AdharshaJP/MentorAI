@@ -22,9 +22,9 @@ export default function VisualizationCard({ recommendation }) {
 
   return (
     <div className="
-      rounded-xl border border-cyan-700 bg-cyan-950/30
+      rounded-2xl border border-cyan-500/30 bg-cyan-500/10 backdrop-blur-sm
       px-4 py-3.5 flex flex-col gap-2.5
-      animate-in fade-in duration-300
+      animate-fade-in-up
     ">
       {/* Header row */}
       <div className="flex items-start justify-between gap-3">
@@ -66,10 +66,10 @@ export default function VisualizationCard({ recommendation }) {
         rel="noopener noreferrer"
         className="
           mt-0.5 self-start inline-flex items-center gap-1.5
-          rounded-lg border border-cyan-600 bg-cyan-900/50
-          hover:bg-cyan-800/60 hover:border-cyan-500
+          rounded-lg border border-cyan-500/40 bg-cyan-500/15
+          hover:bg-cyan-500/25 hover:border-cyan-400/60
           px-3.5 py-1.5 text-xs font-semibold text-cyan-200
-          transition-colors duration-150
+          transition-all duration-150 active:scale-[0.98]
         "
       >
         Open Visualization

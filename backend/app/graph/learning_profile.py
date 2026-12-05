@@ -316,3 +316,75 @@ def profile_to_prompt_context(profile: LearningProfile) -> str:
     lines.append("Use the above to influence HOW you teach. Never reveal solutions earlier because of profile data.")
 
     return "\n".join(lines)
+
+
+# ── Session-end persistence ───────────────────────────────────────────────────
+# Pure Python, no LLM call. Moved out of the old LangGraph update_profile node
+# when the pipeline was collapsed to 2 calls/message — the logic itself is
+# unchanged.
+
+def apply_session_learnings(
+    profile: LearningProfile,
+    *,
+    discoveries: list[str],
+    misconception: str | None,
+    solution_is_optimal: bool,
+    hint_count: int,
+    conversation_history: list[dict],
+    visualization_show: bool,
+    visualization_topic: str,
+    problem: str,
+) -> LearningProfile:
+    """
+    Updates strengths/weaknesses/behavioral-pattern counters and session
+    counters on `profile` from one completed mentor turn/session. Caller is
+    responsible for calling save_profile() afterward.
+    """
+    from app.graph.pedagogy import detect_named_technique
+
+    for concept in discoveries:
+        profile = add_discovery(profile, concept=concept, problem=problem[:100], evidence="(detected during session)")
+        profile = increment_strength(profile, concept)
+
+    if misconception:
+        profile = record_misconception(profile, misconception)
+        misc = misconception.lower()
+        if any(w in misc for w in ("search space", "every possibility", "check all", "brute")):
+            profile = increment_weakness(profile, "search_space_elimination")
+        elif any(w in misc for w in ("monoton", "sorted", "eliminat")):
+            profile = increment_weakness(profile, "monotonicity_reasoning")
+        elif any(w in misc for w in ("abstract", "connect", "relate")):
+            profile = increment_weakness(profile, "abstraction")
+        elif any(w in misc for w in ("invariant", "property holds", "what stays")):
+            profile = increment_weakness(profile, "invariant_reasoning")
+        elif any(w in misc for w in ("complex", "o(n", "time", "space")):
+            profile = increment_weakness(profile, "complexity_analysis")
+        else:
+            profile = increment_weakness(profile, misconception[:40])
+
+    if not solution_is_optimal:
+        profile = increment_pattern(profile, "starts_with_bruteforce")
+
+    early_replies = [t["content"] for t in conversation_history if t.get("turn_type") == "reply"][:3]
+    if any(detect_named_technique(r) for r in early_replies):
+        profile = increment_pattern(profile, "jumps_to_algorithm_names")
+
+    if hint_count >= 3:
+        profile = increment_pattern(profile, "hint_dependent")
+    elif discoveries:
+        profile = increment_pattern(profile, "independent_discoverer")
+
+    confusion_hist = [
+        t for t in conversation_history
+        if t.get("turn_type") in {"hint", "guiding_question"} and "abstract" in t.get("content", "").lower()
+    ]
+    if len(confusion_hist) >= 2:
+        profile = increment_pattern(profile, "avoids_abstraction")
+
+    profile.hint_counts_per_session.append(hint_count)
+    profile.problems_attempted += 1
+
+    if visualization_show and visualization_topic:
+        profile = increment_visualization_need(profile, visualization_topic)
+
+    return profile

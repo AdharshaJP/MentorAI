@@ -1,16 +1,13 @@
-# Abstract service interface — the key to LangGraph-ready architecture.
+# Abstract service interface — lets the mentor backend be swapped freely.
 #
 # Why an abstract base class?
-# The FastAPI route and tests depend only on BaseMentorService.analyze().
-# Today that's fulfilled by GeminiMentorService (single API call + JSON parse).
-# Tomorrow you can drop in a LangGraphMentorService that runs a multi-node
-# graph (intuition analysis → misconception detection → hint selection) and
-# nothing else in the codebase changes — just swap the binding in deps.py.
-#
-# LangGraph migration path:
-#   1. Implement LangGraphMentorService(BaseMentorService)
-#   2. Change get_mentor_service() in deps.py to return LangGraphMentorService()
-#   3. Done — route, tests, and frontend are untouched.
+# The FastAPI route depends only on BaseMentorService.analyze(). Today
+# that's fulfilled by UnifiedMentorService (exactly 2 Groq calls per
+# message: one combined analysis call, one response-generation call — see
+# app/services/unified_mentor_service.py). To swap implementations:
+#   1. Implement YourService(BaseMentorService)
+#   2. Change the binding in app/deps.py
+#   3. Done — route and frontend are untouched.
 
 from abc import ABC, abstractmethod
 from app.models.schemas import MentorRequest, MentorFeedback

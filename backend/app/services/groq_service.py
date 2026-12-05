@@ -5,10 +5,10 @@
 #   response_format={"type": "json_object"} is a hard guarantee of valid JSON —
 #   no regex fence-stripping needed (kept as a safety net anyway).
 #
-# Model choice: llama-3.3-70b-versatile
-#   Best reasoning-to-speed ratio on Groq for structured output tasks.
-#   Switch to mixtral-8x7b-32768 for a faster/cheaper option with slightly
-#   less nuanced feedback.
+# Model choice: openai/gpt-oss-120b
+#   The Llama 3.x models previously used here were retired from Groq's
+#   catalog; gpt-oss-120b is the strongest chat model currently available
+#   that still supports response_format=json_object.
 
 import json
 import os
@@ -33,7 +33,7 @@ if not _api_key:
 # AsyncGroq is safe to share across requests — it manages its own connection pool.
 _client = AsyncGroq(api_key=_api_key)
 
-_MODEL = "llama-3.3-70b-versatile"
+_MODEL = "openai/gpt-oss-120b"
 
 
 def _extract_json(raw: str) -> dict:
