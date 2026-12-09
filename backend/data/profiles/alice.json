@@ -5,15 +5,27 @@
       "problem_context": "Given an integer array nums and an integer target, return the indices of the two numbers such that t",
       "evidence": "(detected during session)",
       "discovered_at": "2026-05-31T15:15:40.794653+00:00"
+    },
+    {
+      "concept": "hashing",
+      "problem_context": "Given an integer array nums and an integer target, return the indices of the two numbers such that t",
+      "evidence": "(detected during session)",
+      "discovered_at": "2026-12-04T19:18:35.517367+00:00"
+    },
+    {
+      "concept": "hashset_name_recognized",
+      "problem_context": "Given an integer array nums and an integer target, return the indices of the two numbers such that t",
+      "evidence": "(detected during session)",
+      "discovered_at": "2026-12-04T19:18:35.517367+00:00"
     }
   ],
   "misconceptions": [
     {
       "description": "I have to check every possibility, there is no other way",
-      "occurrences": 6,
+      "occurrences": 10,
       "resolved": false,
       "first_seen": "2025-01-01T00:00:00+00:00",
-      "last_seen": "2026-06-18T18:17:33.682320+00:00"
+      "last_seen": "2026-12-04T18:32:38.517170+00:00"
     },
     {
       "description": "The array has to be sorted before anything can be done",
@@ -80,10 +92,10 @@
     },
     {
       "description": "The student is not considering the inefficiency of their approach and has not thought about how to eliminate the inner scan.",
-      "occurrences": 2,
+      "occurrences": 6,
       "resolved": false,
       "first_seen": "2026-05-31T14:07:35.248220+00:00",
-      "last_seen": "2026-06-18T18:18:19.234036+00:00"
+      "last_seen": "2026-12-04T18:35:50.295233+00:00"
     },
     {
       "description": "The student believes their current approach is efficient and does not consider the possibility of a more efficient solution.",
@@ -378,6 +390,55 @@
       "resolved": false,
       "first_seen": "2026-06-18T18:13:26.936650+00:00",
       "last_seen": "2026-06-18T18:13:26.936650+00:00"
+    },
+    {
+      "description": "the current double loop runs in quadratic time, which becomes inefficient for larger inputs",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-09-17T17:48:14.997057+00:00",
+      "last_seen": "2026-09-17T17:48:14.997057+00:00"
+    },
+    {
+      "description": "brute_force_is_not_scalable",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-09-17T17:49:06.092288+00:00",
+      "last_seen": "2026-09-17T17:49:06.092288+00:00"
+    },
+    {
+      "description": "Assuming the quadratic solution is sufficient and not recognizing a faster linear‑time method.",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-09-17T17:51:06.315391+00:00",
+      "last_seen": "2026-09-17T17:51:06.315391+00:00"
+    },
+    {
+      "description": "does not yet grasp how the number of inner‑loop iterations grows when the array size increases (scaling of the quadratic",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-09-17T17:55:19.154415+00:00",
+      "last_seen": "2026-09-17T17:55:19.154415+00:00"
+    },
+    {
+      "description": "array_lookup_is_not_constant_time",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-09-17T18:11:56.262100+00:00",
+      "last_seen": "2026-09-17T18:11:56.262100+00:00"
+    },
+    {
+      "description": "you don’t yet see how to retrieve the needed complement instantly for each element",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-12-04T18:33:56.451440+00:00",
+      "last_seen": "2026-12-04T18:33:56.451440+00:00"
+    },
+    {
+      "description": "why a hash map provides constant‑time lookup for the needed",
+      "occurrences": 1,
+      "resolved": false,
+      "first_seen": "2026-12-04T18:34:49.096536+00:00",
+      "last_seen": "2026-12-04T18:34:49.096536+00:00"
     }
   ],
   "hint_counts_per_session": [
@@ -487,20 +548,39 @@
     0,
     0,
     0,
-    0
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
   ],
-  "problems_attempted": 107,
-  "last_updated": "2026-06-18T18:18:19.236055+00:00",
+  "problems_attempted": 124,
+  "last_updated": "2026-12-04T19:18:35.518368+00:00",
   "strengths": {
-    "complement_lookup": 5
+    "complement_lookup": 5,
+    "hashing": 2,
+    "hashset_name_recognized": 1
   },
   "weaknesses": {
-    "search_space_elimination": 15,
+    "search_space_elimination": 16,
     "abstraction": 4,
     "monotonicity_reasoning": 21,
     "the_student's_approach_does_not_consider": 1,
     "the_student_does_not_consider_the_ineffi": 10,
-    "complexity_analysis": 17,
+    "complexity_analysis": 27,
     "the_student_believes_that_checking_every": 1,
     "the_student_believes_their_current_appro": 1,
     "the_student_believes_that_using_binary_s": 1,
@@ -517,14 +597,18 @@
     "the_student_does_not_understand_how_the": 4,
     "the_student_cannot_picture_the_call_stac": 1,
     "the_student_thinks_using_an_array_might": 1,
-    "the_student_struggles_to_visualize_the_i": 1
+    "the_student_struggles_to_visualize_the_i": 1,
+    "does_not_yet_grasp_how_the_number_of_inn": 1,
+    "believes_a_nested_loop_over_all_pairs_is": 1,
+    "you_don’t_yet_see_how_to_retrieve_the_ne": 1,
+    "invariant_reasoning": 1
   },
   "patterns": {
-    "starts_with_bruteforce": 96,
+    "starts_with_bruteforce": 113,
     "hint_dependent": 5,
     "avoids_abstraction": 3,
-    "jumps_to_algorithm_names": 16,
-    "independent_discoverer": 5
+    "jumps_to_algorithm_names": 19,
+    "independent_discoverer": 6
   },
   "visualization_needed": {}
 }
