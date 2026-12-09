@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-04T18:51:31.699889+00:00", "journal_created": true, "problem": "Given an array of integers, return indices of two numbers that add up to target.", "misconception": "", "breakthrough": "use a dict to store seen numbers and check complements in O(1) during one pass", "pattern": "hashing", "confidence": 5}
